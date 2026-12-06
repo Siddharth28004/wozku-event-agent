@@ -4,5 +4,17 @@
     "reason": "User requests escalation for joining link issue for a different email address.",
     "status": "open",
     "created_at": "2026-12-06T06:44:55.808Z"
+  },
+  {
+    "ticket_id": "SUP1796548126345",
+    "reason": "User requests the joining link, which is disallowed. Escalate to human support.",
+    "status": "open",
+    "created_at": "2026-12-06T09:08:46.345Z"
+  },
+  {
+    "ticket_id": "SUP1796548236820",
+    "reason": "User cannot locate delivered email and wants escalation",
+    "status": "open",
+    "created_at": "2026-12-06T09:10:36.820Z"
   }
 ]

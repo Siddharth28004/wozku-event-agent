@@ -28,5 +28,17 @@
     "recipient": "rahul@gmail.com",
     "sent_at": "2026-12-06T06:39:31.916Z",
     "status": "sent"
+  },
+  {
+    "registration_id": "REG101",
+    "recipient": "rahul@gmail.com",
+    "sent_at": "2026-12-06T08:57:13.169Z",
+    "status": "sent"
+  },
+  {
+    "registration_id": "REG101",
+    "recipient": "rahul@gmail.com",
+    "sent_at": "2026-12-06T09:05:20.008Z",
+    "status": "sent"
   }
 ]
