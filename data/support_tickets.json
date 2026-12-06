@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "ticket_id": "SUP1796539495808",
+    "reason": "User requests escalation for joining link issue for a different email address.",
+    "status": "open",
+    "created_at": "2026-12-06T06:44:55.808Z"
+  }
+]

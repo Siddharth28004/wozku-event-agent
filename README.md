@@ -78,6 +78,25 @@ GROQ_API_KEY=your_api_key_here
 npm start
 ```
 
+## Test Scenarios
+
+The project includes a small mock registration database, so you can try these examples after starting the app:
+
+Existing registration: rahul@gmail.com
+Try "I haven't received my joining link."
+The agent should find Rahul's registration and check the email status before suggesting the next step.
+
+Another existing registration: priya@gmail.com
+Try "Can you check my registration and email status?"
+The agent should retrieve Priya's registration details and report the email status.
+
+Non-existent registration: tahul@gmail.com or something like nonexistent@gmail.com
+Try "I haven't received my joining link."
+The agent should inform you that no registration was found for this email.
+
+You can also try asking the agent to resend a joining email or escalate an issue to human support. Email sending is simulated using the local outbox.json file, and escalations are saved in support_tickets.json.
+
+
 ## Important Notes
 
 - This project uses mock JSON data.

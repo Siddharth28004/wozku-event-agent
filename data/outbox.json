@@ -22,5 +22,11 @@
     "recipient": "sneha@gmail.com",
     "sent_at": "2026-12-04T18:07:53.174Z",
     "status": "sent"
+  },
+  {
+    "registration_id": "REG101",
+    "recipient": "rahul@gmail.com",
+    "sent_at": "2026-12-06T06:39:31.916Z",
+    "status": "sent"
   }
 ]
