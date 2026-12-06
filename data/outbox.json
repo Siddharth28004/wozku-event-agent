@@ -1,0 +1,26 @@
+[
+  {
+    "registration_id": "REG101",
+    "recipient": "rahul@gmail.com",
+    "sent_at": "2026-12-04T18:00:44.748Z",
+    "status": "sent"
+  },
+  {
+    "registration_id": "REG102",
+    "recipient": "priya@gmail.com",
+    "sent_at": "2026-12-04T18:03:30.217Z",
+    "status": "sent"
+  },
+  {
+    "registration_id": "REG101",
+    "recipient": "rahul@gmail.com",
+    "sent_at": "2026-12-04T18:04:56.564Z",
+    "status": "sent"
+  },
+  {
+    "registration_id": "REG104",
+    "recipient": "sneha@gmail.com",
+    "sent_at": "2026-12-04T18:07:53.174Z",
+    "status": "sent"
+  }
+]

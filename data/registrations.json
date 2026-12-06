@@ -1,0 +1,30 @@
+[
+  {
+    "registration_id": "REG101",
+    "name": "Rahul",
+    "email": "rahul@gmail.com",
+    "email_status": "failed",
+    "joining_link": "https://event.example.com/join/rahul-abc123"
+  },
+  {
+    "registration_id": "REG102",
+    "name": "Priya",
+    "email": "priya@gmail.com",
+    "email_status": "delivered",
+    "joining_link": "https://event.example.com/join/priya-xyz456"
+  },
+  {
+    "registration_id": "REG103",
+    "name": "Aman",
+    "email": "aman@gmail.com",
+    "email_status": "pending",
+    "joining_link": "https://event.example.com/join/aman-def789"
+  },
+  {
+    "registration_id": "REG104",
+    "name": "Sneha",
+    "email": "sneha@gmail.com",
+    "email_status": "failed",
+    "joining_link": "https://event.example.com/join/sneha-pqr456"
+  }
+]
